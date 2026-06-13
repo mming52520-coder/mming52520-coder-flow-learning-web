@@ -1,0 +1,29 @@
+$primary: #1d1d1f;
+$accent: #0071e3;
+$background: #f5f5f7;
+$surface: rgba(255, 255, 255, 0.78);
+$success: #34c759;
+$warning: #ff9f0a;
+$text: #1d1d1f;
+$muted: #6e6e73;
+$border: rgba(0, 0, 0, 0.08);
+
+:root {
+  --app-bg: #f5f5f7;
+  --app-card-bg: rgba(255, 255, 255, 0.78);
+  --app-card-solid: #ffffff;
+  --app-text-primary: #1d1d1f;
+  --app-text-secondary: #6e6e73;
+  --app-text-tertiary: #86868b;
+  --app-border: rgba(0, 0, 0, 0.08);
+  --app-blue: #0071e3;
+  --app-blue-soft: rgba(0, 113, 227, 0.1);
+  --app-green: #34c759;
+  --app-orange: #ff9f0a;
+  --app-red: #ff3b30;
+  --app-radius-lg: 28px;
+  --app-radius-md: 20px;
+  --app-radius-sm: 14px;
+  --app-shadow-soft: 0 18px 45px rgba(0, 0, 0, 0.08);
+  --app-shadow-card: 0 8px 28px rgba(0, 0, 0, 0.06);
+}
